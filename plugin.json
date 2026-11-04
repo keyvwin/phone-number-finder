@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "phone-number-finder",
+  "version": "1.0.0",
+  "description": "Phone Number Finder for Cursor, Claude Code and Grok Bot: verified mobile phone numbers (direct dials, mostly US) for people you have by profile URL, email or name and company domain, call lists with a mobile number and a live email on every row, and companies hiring now turned into a call list. Misses are free.",
+  "author": {
+    "name": "b2bsearch",
+    "url": "https://apify.com/b2bsearch"
+  },
+  "homepage": "https://apify.com/b2bsearch",
+  "repository": "https://github.com/keyvwin/phone-number-finder",
+  "license": "MIT",
+  "keywords": [
+    "phone-number-finder",
+    "mobile-number-lookup",
+    "mobile-phone",
+    "cell-phone",
+    "direct-dial",
+    "phone-enrichment",
+    "call-list",
+    "cold-calling",
+    "b2bsearch",
+    "mcp",
+    "cursor",
+    "grok-bot",
+    "apify"
+  ]
+}

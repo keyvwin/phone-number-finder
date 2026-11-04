@@ -1,0 +1,17 @@
+{
+  "name": "phone-number-finder",
+  "owner": {
+    "name": "b2bsearch"
+  },
+  "metadata": {
+    "description": "Phone Number Finder for Cursor, Claude Code and Grok Bot: verified mobile phone numbers (direct dials, mostly US) for people you have by profile URL, email or name and company domain, call lists with a mobile number and a live email on every row, and companies hiring now turned into a call list. Misses are free.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "phone-number-finder",
+      "source": "./",
+      "description": "Phone Number Finder for Cursor, Claude Code and Grok Bot: verified mobile phone numbers (direct dials, mostly US) for people you have by profile URL, email or name and company domain, call lists with a mobile number and a live email on every row, and companies hiring now turned into a call list. Misses are free."
+    }
+  ]
+}
