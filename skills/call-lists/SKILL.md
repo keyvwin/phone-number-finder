@@ -21,8 +21,8 @@ Before a non-US calling list, tell the user to expect very few rows (misses are 
 | Situation | Tool | Per 1,000 (Free / Starter / Scale / Business and up) |
 |---|---|---|
 | New list, a number on every row | `b2bsearch--b2b-leads-with-phones` | lead $3 / $2.50 / $2 / $1.50, plus number $5 / $4 / $3.50 / $3 |
-| New email list, numbers where on record | `call-actor` → `b2bsearch/b2b-leads-finder` with `includePhones: true` | lead price; numbers free until mid-November 2026, then $5 / $4 / $3.50 / $3 per lead with a number |
-| Leads already in hand, numbers for a shortlist | `b2bsearch--linkedin-to-phone` | $12 / $11 / $10 / $9 per number found |
+| New email list, numbers where on record | `call-actor` → `b2bsearch/b2b-leads-finder` with `includePhones: true` | lead price, plus number $5 / $4 / $3.50 / $3 per lead with a number |
+| Leads already in hand, numbers for a shortlist | `b2bsearch--linkedin-to-phone` | $18 / $18 / $16 / $14 per number found, a miss is free |
 
 So 1,000 leads with numbers cost $8 on the Free plan and $4.50 on Business and up. The
 tool description's price applies if it differs.
@@ -42,16 +42,24 @@ build the email list first (`b2bsearch/b2b-leads-finder` through `call-actor`), 
 
 ## `b2bsearch--b2b-leads-with-phones`
 
-Same filters as the leads finder (`jobTitles`, `seniority`, `countries`, `cities`,
+Same filters as the leads finder (`jobTitles`, `seniority`, which now also takes the
+title-tag levels `owner`, `head`, `partner`, `senior`, `entry`, `intern` (with any of these
+six chosen, `other` cannot be added), `countries`, `cities`,
 `industries`, `companySizeMin` / `companySizeMax`, `companyDomains`, `keywords`,
 `emailType`, `maxPerCompany`, `excludeDatasets`, `updatedAfter`, the exclude fields and
-`apolloUrl`), plus `phoneRequired`: on (default) every lead has a number; off, a live
+`apolloUrl`), plus `departments` (the function the person works in, such as `sales` or
+`marketing`), `excludeKeywords` (drop people whose headline has a word, up to 10) and
+`phoneRequired`: on (default) every lead has a number; off, a live
 email is enough and the number is added where one is on record (the number is then
 charged only for leads that have one).
 
 Rows: `phone` (E.164), `phones` (every number on record), `email`, `emailType`,
-`fullName`, `jobTitle`, `companyName`, `companyDomain`, `location`, the profile URL. A
-`skipped_no_contact` note row says how many people were skipped free.
+`fullName`, `jobTitle`, `companyName`, `companyDomain`, `location`, the profile URL. At the
+same price each lead also carries, when on record, the employer (`companyWebsite`,
+`companyFounded`, `companyCity`, `companyCountry`), its funding (`fundingStage`,
+`lastFundingDate`, `lastFundingAmountUsd`) and tenure (`positionStartYear`,
+`currentTenureYears`, `totalExperienceYears`). A `skipped_no_contact` note row says how
+many people were skipped free.
 
 ## `b2bsearch--linkedin-to-phone`
 

@@ -60,10 +60,11 @@ Point these rows out and suggest checking `linkedinUrl` or the job title.
 
 ## Cost
 
-Per 1,000 numbers found: $12 on the Free plan, $11 on Starter, $10 on Scale, $9 on Business
-and up (read from the Apify Store on 2026-10-30; the tool description's price applies if it
-differs). `social-handle-lookup` charges $8 per 1,000 people delivered with a live contact,
-$3.20 per profile otherwise. State the ceiling (entries × $0.012) and the expected count
+Per 1,000 numbers found: $18 on the Free and Starter plans, $16 on Scale, $14 on Business
+and up; a miss is free (read from the Apify Store on 2026-12-08; the tool description's
+price applies if it differs). `social-handle-lookup` charges $8 per 1,000 people delivered
+with a live contact ($7.20 Scale, $6.40 Business and up), $3.20 per profile otherwise
+($2.88, $2.56). State the ceiling (entries × $0.018) and the expected count
 from the hit rates above before the run.
 
 ## Rules

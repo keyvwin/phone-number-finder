@@ -114,18 +114,19 @@ Streamable HTTP, OAuth 2.1 with dynamic client registration; an `Authorization: 
 
 ## Pricing and the Free plan
 
-Per 1,000 found, read from the Apify Store on 2026-10-30 (the tool description's price
+Per 1,000 found, read from the Apify Store on 2026-12-08 (the tool description's price
 applies if it differs):
 
-| Tool | Charged when | Free plan | Business plan and up |
-|---|---|---|---|
-| `linkedin-to-phone`, `email-to-phone`, `name-to-phone` | a mobile number is found | $12 | $9 |
-| `b2b-leads-with-phones` | a lead is delivered / plus its number | $3 + $5 | $1.50 + $3 |
-| `people-database-search` count | never | free | free |
+| Tool | Charged when | Free | Starter | Scale | Business and up |
+|---|---|---|---|---|---|
+| `linkedin-to-phone`, `email-to-phone`, `name-to-phone` | a mobile number is found | $18 | $18 | $16 | $14 |
+| `b2b-leads-with-phones` | a lead is delivered / plus its number | $3 + $5 | $2.50 + $4 | $2 + $3.50 | $1.50 + $3 |
+| `people-database-search` count | never | free | free | free | free |
 
 A miss, an invalid entry and a person without a number are free rows that say why. On the
-Free Apify plan a run started by an agent returns at most 25 rows on
-`b2b-leads-with-phones` and `people-database-search`, and 500 rows a month per Actor.
+Free Apify plan a run delivers up to 100 rows (25 when an agent starts it on
+`b2b-leads-with-phones` and `people-database-search`), and 500 rows a month per Actor.
+Counts and previews are free and outside that allowance.
 
 ## Rules the skills follow
 

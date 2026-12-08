@@ -1,7 +1,7 @@
 {
   "name": "phone-number-finder",
   "displayName": "Phone Number Finder",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Phone Number Finder for Cursor, Claude Code and Grok Bot: verified mobile phone numbers (direct dials, mostly US) for people you have by profile URL, email or name and company domain, call lists with a mobile number and a live email on every row, and companies hiring now turned into a call list. Misses are free.",
   "author": {
     "name": "b2bsearch",
