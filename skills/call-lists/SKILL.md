@@ -82,3 +82,12 @@ Rows: `_status` (`found`, `no_phone`, `not_found`, `profile_removed`, `invalid`)
   person the user named, never a list to dial through; the agent says it is an assistant
   calling on the user's behalf. Dialing a list is the user's job, with their own dialer
   and their own compliance checks.
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [Leads Scraper with Mobile Numbers & Emails](https://apify.com/b2bsearch/b2b-leads-with-phones)
+- [LinkedIn Phone Number Finder](https://apify.com/b2bsearch/linkedin-to-phone)
+- [B2B Leads Finder & Scraper](https://apify.com/b2bsearch/b2b-leads-finder)
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+<!-- actor-links:end -->

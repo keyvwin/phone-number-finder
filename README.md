@@ -154,3 +154,16 @@ commands/                    /call-list, /hiring-to-calls
 ```
 
 Part of the [b2bsearch plugins](https://github.com/keyvwin/b2bsearch-plugin). MIT licence.
+
+<!-- actor-links:start -->
+## Apify Actors used here
+
+- [LinkedIn Phone Number Finder](https://apify.com/b2bsearch/linkedin-to-phone)
+- [Email to Phone Number Finder](https://apify.com/b2bsearch/email-to-phone)
+- [Phone Number Finder by Name & Company](https://apify.com/b2bsearch/name-to-phone)
+- [Leads Scraper with Mobile Numbers & Emails](https://apify.com/b2bsearch/b2b-leads-with-phones)
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+- [Companies Hiring Now](https://apify.com/b2bsearch/hiring-companies-finder)
+- [GitHub, X & Facebook Handle to LinkedIn Profile Finder](https://apify.com/b2bsearch/social-handle-lookup)
+- [Bulk LinkedIn Profile Scraper & Email Enrichment](https://apify.com/b2bsearch/bulk-people-enrichment)
+<!-- actor-links:end -->
