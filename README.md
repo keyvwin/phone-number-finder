@@ -18,7 +18,7 @@ are free.
 | the same description | a free count before anything is paid | `b2bsearch--people-database-search` (`mode: "count"`) |
 | a role being hired, a country | hiring companies, the people who own the hire, their numbers | `call-actor` → `b2bsearch/hiring-companies-finder`, then `linkedin-to-phone` |
 | GitHub, X or Facebook handles | the person, emails and phones | `call-actor` → `b2bsearch/social-handle-lookup` |
-| a CSV export from a CRM | every row enriched: email, mobile number, profile | `call-actor` → `b2bsearch/waterfall-lead-enrichment` |
+| a CSV export from a CRM | every row enriched: email, mobile number, profile | `call-actor` → `b2bsearch/bulk-people-enrichment` |
 
 Two skills teach the agent the method: pick the cheapest route, quote the measured hit
 rate and the most a run can cost before it starts, report the free misses and why. See
